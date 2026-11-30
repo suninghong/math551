@@ -30,6 +30,7 @@ N_EMP = len(EMPLOYEES)
 PHYS = range(0, N_PHYS)
 NURSES = range(N_PHYS, N_EMP)
 HOURS = 8
+SWAP_P = 0.7   # share of proposals that swap a person (rest add/remove one)
 
 # ---------------- weights, ranked by real-world importance ----------------
 # Tier 1 - patient safety: an unstaffed shift can hurt patients, so it must
@@ -139,7 +140,7 @@ def propose(x):
     y = [r[:] for r in x]
     k = random.randrange(N_SHIFTS)
     group = PHYS if random.random() < 0.25 else NURSES
-    if random.random() < 0.7:
+    if random.random() < SWAP_P:
         on = [e for e in group if y[e][k]]
         off = [e for e in group if not y[e][k]]
         if on and off:
