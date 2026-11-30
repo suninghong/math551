@@ -1,4 +1,4 @@
-"""Compare simulated-annealing settings: several seeds per configuration."""
+"""Compare simulated-annealing settings: several seeds per configuration. Five seeds in total"""
 import random, statistics, sys, json
 from multiprocessing import Pool
 import hospital_schedule_sa as m

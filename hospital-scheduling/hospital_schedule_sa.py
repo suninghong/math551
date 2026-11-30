@@ -3,7 +3,7 @@ Hospital weekly schedule via Simulated Annealing (Metropolis algorithm).
 
 Setup:
   - 7 days x 3 shifts (morning / afternoon / night, 8h each) = 21 shifts per week
-  - 5 physicians, 15 nurses
+  - 5 physicians, 15 nurses based on the class discussion
   - Each shift needs 1 physician + 3 nurses
   - The schedule repeats every week, so Sunday is followed by Monday (cyclic)
 
