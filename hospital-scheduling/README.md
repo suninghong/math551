@@ -50,7 +50,7 @@ An understaffed shift can hurt patients. Each penalty here is larger than *all* 
 | An employee working fewer than 30 hours/week | −8 per employee | Not enough income |
 | Uneven workload (standard deviation of shifts per person) | −6 × std dev | Unequal loads cause resentment |
 
-### Tier 4: Quality of life (bonuses)
+### Tier 4: Quality of life (bonuses, the plus in the class)
 | Rule | Points | Why |
 |---|---|---|
 | A full Saturday **or** Sunday off | +1.5 per employee | Class definition |

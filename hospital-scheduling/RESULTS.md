@@ -24,7 +24,7 @@ Each configuration was run with 5 random seeds (1–5). Every final schedule is 
 4. **Mostly swaps is better.** Swaps keep each shift's head count fixed and fine-tune who works with whom. With 70% add/remove moves the mean falls to 166.2, because most of those moves break staffing and are rejected, which wastes steps. Raising swaps to 95% gave 184.1 and the most consistent results (std dev 2.9).
 5. **The overstaff penalty is necessary (this confirms the earlier prediction).** Without it, the algorithm puts 16–19 extra people on shifts (100–103 people across 21 shifts instead of 84) to collect "fixed partner" rewards. Scored by the normal rules, this falls to about 0 and causes 4 hard violations, mainly people working over 40 hours. This is a classic case of **the algorithm exploiting a loophole in the scoring function**.
 
-## Caveats
+## What you should pay attention to
 
 - 5 seeds per configuration is a small sample. The baseline's std dev is 9, so differences under about 10 points (for example baseline vs. high start T) are not reliable.
 - The weights themselves were chosen by judgment. These experiments only compare *how well the search works*, not *what counts as a good schedule*.
